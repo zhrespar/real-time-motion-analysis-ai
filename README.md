@@ -6,7 +6,7 @@ Telefon Kamerasıyla Gerçek Zamanlı Hareket Form Analizi ve Otomatik Geri Bild
 
 Bu proje, mobil telefon kamerası kullanarak sensör gerektirmeden gerçek zamanlı insan hareketi analizi gerçekleştiren yapay zekâ tabanlı bir rehabilitasyon sistemidir. Sistem, insan iskeletini çıkararak eklem açılarını hesaplar ve makine öğrenmesi modeli ile hareket formunu değerlendirir. Hatalı hareketler tespit edildiğinde kullanıcıya anlık geri bildirim sağlar.
 
-Proje TÜBİTAK 2209-B kapsamında geliştirilmiş olup sanayi iş birliği ile ürünleştirilebilir bir mobil prototip ortaya koymayı hedeflemektedir.
+Proje TÜBİTAK kapsamında geliştirilecek olup sanayi iş birliği ile ürünleştirilebilir bir mobil app ortaya koymayı hedeflemektedir.
 
 # Kullanılan Teknolojiler
 
